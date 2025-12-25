@@ -16,6 +16,7 @@ class ReviewOrderActivity : AppCompatActivity() {
 
         binding.btnProceedToPayment.setOnClickListener {
 
+
         }
     }
 }

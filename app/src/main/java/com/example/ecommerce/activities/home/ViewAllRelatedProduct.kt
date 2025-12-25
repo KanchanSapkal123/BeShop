@@ -12,6 +12,7 @@ class ViewAllRelatedProduct : AppCompatActivity() {
 
     private lateinit var binding: ActivityViewAllRelatedProductBinding
 
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityViewAllRelatedProductBinding.inflate(layoutInflater)
