@@ -17,6 +17,7 @@ class ProductDetailsActivity : AppCompatActivity() {
         setOnClickListener()
     }
 
+
     private fun setOnClickListener() {
         binding.btnBuyNow.setOnClickListener {
             val intent = Intent(this, ReviewOrderActivity::class.java)

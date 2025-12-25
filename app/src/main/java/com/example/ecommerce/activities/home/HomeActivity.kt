@@ -42,6 +42,7 @@ class HomeActivity : AppCompatActivity() {
                 R.id.nav_profile -> replaceFragment(ProfileFragment())
             }
             true
+
         }
 
     }

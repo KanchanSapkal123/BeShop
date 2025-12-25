@@ -24,6 +24,7 @@ class CategoryFragment : Fragment() {
         CategoryModel(R.drawable.boy_3, "Kids"),
     )
 
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
