@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Review Your Order"
+            android:textSize="16sp"
+            android:textColor="#000"
+            android:fontFamily="@font/poppins_bold"
+            android:paddingBottom="12dp"/>
+
+        <!-- ORDER PRODUCT CARD -->
+        <LinearLayout
+            android:padding="12dp"
+            android:background="#F8F8F8"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <ImageView
+                android:id="@+id/ivProductImageReview"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/smartwatch"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvReviewProductName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Smart Watch with Fitness Tracker"
+                    android:textColor="#000000"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/poppins_regular"/>
+
+                <TextView
+                    android:id="@+id/tvReviewProductPrice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="₹899"
+                    android:textColor="#E91E63"
+                    android:textSize="18sp"
+                    android:fontFamily="@font/poppins_bold"
+                    android:layout_marginTop="6dp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- DELIVERY ADDRESS -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delivery Address"
+            android:textSize="14sp"
+            android:textColor="#000"
+            android:fontFamily="@font/poppins_bold"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvDeliveryAddressReview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="House No 12, Main Road, Pune, Maharashtra"
+            android:textColor="#444"
+            android:textSize="12sp"
+            android:fontFamily="@font/poppins_regular"
+            android:paddingBottom="12dp" />
+
+        <!-- PAYMENT SUMMARY -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Price Details"
+            android:textSize="14sp"
+            android:textColor="#000"
+            android:fontFamily="@font/poppins_bold"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Price (1 item): ₹899\nDelivery: FREE\nTotal Amount: ₹899"
+            android:textColor="#444"
+            android:textSize="12sp"
+            android:fontFamily="@font/poppins_regular"
+            android:paddingBottom="20dp" />
+
+        <!-- PROCEED BUTTON -->
+        <TextView
+            android:id="@+id/btnProceedToPayment"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Proceed to Payment"
+            android:background="@drawable/category_bg_pink"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:fontFamily="@font/poppins_bold"
+            android:textSize="14sp"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

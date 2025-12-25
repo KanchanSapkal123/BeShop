@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "772155287506",
+    "firebase_url": "https://ecommerce-6ee7d-default-rtdb.firebaseio.com",
+    "project_id": "ecommerce-6ee7d",
+    "storage_bucket": "ecommerce-6ee7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772155287506:android:9ee8c820f119914fb50a0b",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK1srPwVFVyVjU_MGv11NFKiJT7A9U_Og"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772155287506:android:e24f297aaf9970bfb50a0b",
+        "android_client_info": {
+          "package_name": "com.example.meesho"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK1srPwVFVyVjU_MGv11NFKiJT7A9U_Og"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
