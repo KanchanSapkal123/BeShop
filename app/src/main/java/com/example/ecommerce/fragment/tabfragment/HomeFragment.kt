@@ -16,7 +16,6 @@ import com.example.ecommerce.model.Product
 
 class HomeFragment : Fragment() {
 
-
     private lateinit var binding: FragmentHomeBinding
     private lateinit var trendingList: ArrayList<Product>
     private lateinit var trendingAdapter: DetailAdapter
