@@ -10,7 +10,6 @@ import androidx.fragment.app.Fragment
 import com.example.ecommerce.R
 import com.example.ecommerce.activities.cart.CartActivity
 import com.example.ecommerce.databinding.ActivityHomeBinding
-import com.example.ecommerce.fragment.tabfragment.OrderFragment
 import com.example.ecommerce.fragment.tabfragment.CategoryFragment
 import com.example.ecommerce.fragment.tabfragment.HomeFragment
 import com.example.ecommerce.fragment.tabfragment.ProfileFragment
@@ -20,7 +19,6 @@ class HomeActivity : AppCompatActivity() {
     private lateinit var binding: ActivityHomeBinding
 
     override fun onCreate(savedInstanceState: Bundle?) {
-
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
@@ -42,11 +40,14 @@ class HomeActivity : AppCompatActivity() {
                 R.id.nav_profile -> replaceFragment(ProfileFragment())
             }
             true
+        }
 
+        binding.ivCart.setOnClickListener {
+            val intent = Intent(this@HomeActivity, CartActivity::class.java)
+            startActivity(intent)
         }
 
     }
-
 
     private fun replaceFragment(fragment: Fragment) {
         supportFragmentManager.beginTransaction()
